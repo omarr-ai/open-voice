@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: lts/*
           cache: npm
-      - run: rustup update stable --profile minimal
+      - run: rustup update stable
       - run: rustup component add rustfmt clippy
       - run: npm ci
       - run: npm test
