@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="307.5 307.5 640 640">
+  <defs>
+    <filter id="silhouette" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.04" intercept="-0.04"/>
+        <feFuncG type="linear" slope="1.04" intercept="-0.04"/>
+        <feFuncB type="linear" slope="1.04" intercept="-0.04"/>
+      </feComponentTransfer>
+    </filter>
+    <mask id="mascot" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254" style="mask-type:luminance">
+      <image xlink:href="open-voice-avatar.png" width="1254" height="1254" filter="url(#silhouette)"/>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="#278e8a" mask="url(#mascot)"/>
+  <circle cx="584.5" cy="539" r="40" fill="#278e8a"/>
+  <circle cx="680" cy="539" r="40" fill="#278e8a"/>
+  <circle cx="584.5" cy="539" r="21.5" fill="#ffffff"/>
+  <circle cx="680" cy="539" r="21.5" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,152 @@
+/* Appearance tokens preserve the workspace geometry. */
+:root[data-theme="light"] {
+  --card: #ffffff;
+  --subcard: #f9fafb;
+  --border: #e0e4e9;
+  --line: #e0e4e9;
+  --faint: #6b7582;
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --text: #252b33;
+  --muted: #65717e;
+  --accent: #138c87;
+  --ink-6f6f6f: #65717e;
+  --ink-8a8a8a: #65717e;
+  --surface-2a2a2a: #dde3ea;
+  --surface-0e0e0e: #f6f7f9;
+  --surface-191919: #eef1f5;
+  --line-262626: #e0e4e9;
+  --ink-bdbdbd: #525d6b;
+  --ink-b4b4b4: #525d6b;
+  --surface-1c1c1c: #eef1f5;
+  --ink-f2f2f2: #252b33;
+  --surface-1f1f1f: #eef1f5;
+  --ink-f0f0f0: #252b33;
+  --line-1e1e1e: #e0e4e9;
+  --ink-e6e6e6: #252b33;
+  --surface-161616: #ffffff;
+  --ink-c4c4c4: #252b33;
+  --surface-151515: #ffffff;
+  --line-3b3b3b: #e0e4e9;
+  --ink-eee: #252b33;
+  --surface-e9e9e9: #dde3ea;
+  --ink-141414: #65717e;
+  --surface-303030: #dde3ea;
+  --ink-7b7b7b: #65717e;
+  --ink-777: #65717e;
+  --surface-141414: #ffffff;
+  --ink-9a9a9a: #525d6b;
+  --ink-d0d0d0: #252b33;
+  --surface-1a1a1a: #eef1f5;
+  --line-232323: #e0e4e9;
+  --ink-b5b5b5: #525d6b;
+  --surface-242424: #eef1f5;
+  --ink-ececec: #252b33;
+  --surface-111: #ffffff;
+  --line-1f1f1f: #e0e4e9;
+  --ink-c5c5c5: #252b33;
+  --line-292929: #e0e4e9;
+  --ink-9b9b9b: #525d6b;
+  --ink-aaa: #525d6b;
+  --line-303030: #e0e4e9;
+  --ink-c9c9c9: #252b33;
+  --surface-121212: #ffffff;
+  --line-2b2b2b: #e0e4e9;
+  --line-333: #e0e4e9;
+  --surface-222: #eef1f5;
+  --surface-515151: #dde3ea;
+  --ink-999: #525d6b;
+  --ink-a6a6a6: #525d6b;
+  --ink-ccc: #252b33;
+  --surface-171717: #ffffff;
+  --line-242424: #e0e4e9;
+  --line-282828: #e0e4e9;
+  --ink-9c9c9c: #525d6b;
+  --ink-d4d4d4: #252b33;
+  --ink-888: #65717e;
+  --ink-f3f3f3: #252b33;
+  --surface-e7e7e7: #dde3ea;
+  --line-e7e7e7: #c5cdd6;
+  --ink-171717: #65717e;
+  --surface-fff: #dde3ea;
+  --ink-c7c7c7: #252b33;
+  --line-2c2c2c: #e0e4e9;
+  --line-1c1c1c: #e0e4e9;
+  --ink-bcbcbc: #525d6b;
+  --ink-a5a5a5: #525d6b;
+  --ink-ddd: #252b33;
+  --ink-d2d2d2: #252b33;
+  --ink-e3e3e3: #252b33;
+  --surface-343434: #dde3ea;
+  --surface-aaa: #dde3ea;
+  --surface-1e1e1e: #eef1f5;
+  --line-252525: #e0e4e9;
+  --line-1c2423: #e0e4e9;
+  --surface-181818e6: #ffffffe6;
+  --ink-bbb: #525d6b;
+  --surface-0008: #f6f7f988;
+  --ink-929292: #525d6b;
+  --ink-c2c2c2: #252b33;
+  --surface-666: #dde3ea;
+  --line-343434: #e0e4e9;
+  --line-222: #e0e4e9;
+  --surface-777: #dde3ea;
+  --line-434343: #c5cdd6;
+  --surface-151a19: #ffffff;
+  --ink-8d9290: #525d6b;
+  --ink-c6c6c6: #252b33;
+  --surface-202020: #eef1f5;
+  --line-363636: #e0e4e9;
+  --ink-727272: #65717e;
+  --surface-252525: #eef1f5;
+  --surface-1c2523: #eef1f5;
+  --ink-969696: #525d6b;
+  --ink-dedede: #252b33;
+  --ink-858585: #65717e;
+  --ink-d7d7d7: #252b33;
+  --line-3c3c3c: #c5cdd6;
+  --surface-131b19: #ffffff;
+  --ink-7f8a85: #65717e;
+  --ink-d8d8d8: #252b33;
+  --ink-8c8c8c: #65717e;
+  --line-ffffff04: #c5cdd604;
+  --ink-7e7e7e: #65717e;
+  --line-3a3a3a: #e0e4e9;
+}
+:root[data-theme="light"] .select-option[aria-selected="true"],
+:root[data-theme="light"] .menu-item.selected {
+  background: #e2f2ef;
+  color: #21645e;
+  border-color: #9bcfc5;
+}
+:root[data-theme="light"] .select-option[aria-selected="true"] kbd {
+  background: #d5eae4;
+  color: #225b53;
+  border-color: #b4cfc5;
+}
+:root[data-theme="light"] .tag.teal,
+:root[data-theme="light"] .template-pill,
+:root[data-theme="light"] .message-system {
+  color: #26776f;
+  background: #e6f3ef;
+  border-color: #bfdcd4;
+}
+:root[data-theme="light"] .activity-cell.level-0 {
+  background: #e6e9ee;
+}
+:root[data-theme="light"] .button {
+  color: #ffffff;
+}
+:root[data-theme="light"] .button.secondary {
+  color: #414b58;
+}
+:root[data-theme="light"] .select-trigger[aria-expanded="true"] {
+  background: #f4fbf8;
+}
+:root[data-theme="light"] dialog::backdrop {
+  background: #23324740;
+}
+:root[data-theme="light"] .audio-timeline {
+  --waveform-remaining: #cbd2dc;
+  --waveform-played: #626d7d;
+}

@@ -1,0 +1,32 @@
+.setting-control {
+  min-width: min(220px, 100%);
+}
+.discovered-models {
+  max-height: 190px;
+  overflow-y: auto;
+  margin-top: 12px;
+}
+.original-transcript {
+  margin-top: 18px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.original-transcript summary {
+  cursor: pointer;
+  padding: 6px 0;
+}
+.discovered-models .menu-item {
+  overflow-wrap: anywhere;
+  padding: 9px 12px;
+}
+.transcript[dir="auto"],
+.agent-body[dir="auto"],
+.user-bubble[dir="auto"] {
+  text-align: start;
+  unicode-bidi: plaintext;
+}
+@media (min-width: 800px) {
+  .setting-row > div:first-child {
+    max-width: 65%;
+  }
+}

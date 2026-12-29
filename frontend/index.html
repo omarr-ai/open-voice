@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e0e0e" />
+    <meta
+      name="description"
+      content="Open Voice workspace for recordings, conversations, reusable voice templates, and models."
+    />
+    <title>Open Voice — Workspace</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="stylesheet" href="styles/profile.css" />
+    <link rel="stylesheet" href="styles/light.css" />
+    <link rel="stylesheet" href="styles/desktop.css" />
+  </head>
+  <body>
+    <svg
+      class="mascot-defs"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <defs>
+        <filter id="mascot-invert" color-interpolation-filters="sRGB">
+          <feColorMatrix
+            type="matrix"
+            values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"
+          />
+        </filter>
+        <mask
+          id="project-mascot-mask"
+          maskUnits="userSpaceOnUse"
+          x="0"
+          y="0"
+          width="1254"
+          height="1254"
+          style="mask-type: luminance"
+        >
+          <image
+            href="assets/open-voice-avatar.png"
+            width="1254"
+            height="1254"
+            filter="url(#mascot-invert)"
+          />
+        </mask>
+        <symbol id="project-mascot" viewBox="350 350 555 555">
+          <rect
+            width="1254"
+            height="1254"
+            fill="currentColor"
+            mask="url(#project-mascot-mask)"
+          />
+          <circle cx="584.5" cy="539" r="21.5" fill="white" />
+          <circle cx="680" cy="539" r="21.5" fill="white" />
+        </symbol>
+      </defs>
+    </svg>
+    <div class="workspace" id="workspace">
+      <nav class="rail" aria-label="Main navigation">
+        <button
+          type="button"
+          class="brand-logo"
+          data-nav="home"
+          aria-label="Open Voice home"
+          title="Open Voice"
+        >
+          <svg class="project-avatar brand-mascot" aria-hidden="true">
+            <use href="#project-mascot" />
+          </svg>
+        </button>
+        <div class="rail-items" id="navigation"></div>
+        <div class="rail-spacer"></div>
+        <button
+          class="nav-button"
+          data-nav="settings"
+          title="Settings"
+          aria-label="Settings"
+        >
+          <span data-icon="settings"></span>
+        </button>
+        <button
+          class="profile"
+          data-nav="profile"
+          title="Your profile"
+          aria-label="Your profile"
+        >
+          Y
+        </button>
+      </nav>
+      <main class="canvas" id="main-pane">
+        <header class="pane-header">
+          <span class="pane-title" id="page-title">Recordings</span>
+          <div class="grow"></div>
+          <button
+            class="template-pill"
+            id="active-template"
+            title="Choose a saved voice template"
+          >
+            <i></i><span>Professional email</span>
+          </button>
+          <button
+            class="icon-button"
+            id="toggle-chat"
+            title="Hide assistant"
+            aria-label="Hide assistant"
+            aria-expanded="true"
+          >
+            <span data-icon="panel"></span>
+          </button>
+          <button
+            class="icon-button"
+            id="focus-canvas"
+            title="Focus workspace"
+            aria-label="Focus workspace"
+          >
+            <span data-icon="expand"></span>
+          </button>
+        </header>
+        <div class="main-scroll" id="main-content" tabindex="-1"></div>
+      </main>
+      <div
+        class="resizer"
+        id="resizer"
+        role="separator"
+        aria-label="Resize assistant panel"
+        aria-orientation="vertical"
+        tabindex="0"
+      >
+        <i></i>
+      </div>
+      <aside class="chat" id="chat-pane" aria-label="Open Voice assistant">
+        <header class="pane-header chat-header">
+          <span class="pane-title" id="conversation-title"
+            >A follow-up worth sending</span
+          >
+          <div class="grow"></div>
+          <button
+            class="icon-button"
+            id="chat-menu"
+            title="Conversation actions"
+            aria-label="Conversation actions"
+          >
+            <span data-icon="more"></span></button
+          ><button
+            class="icon-button"
+            id="new-chat"
+            title="New conversation"
+            aria-label="New conversation"
+          >
+            <span data-icon="plus-circle"></span></button
+          ><button
+            class="icon-button"
+            id="focus-chat"
+            title="Focus conversation"
+            aria-label="Focus conversation"
+          >
+            <span data-icon="expand"></span>
+          </button>
+        </header>
+        <div class="messages" id="messages" aria-live="polite"></div>
+        <div class="composer-wrap">
+          <div id="composer-template" class="composer-template"></div>
+          <form class="composer" id="composer">
+            <textarea
+              id="draft"
+              rows="2"
+              placeholder="Ask about your words…"
+              aria-label="Message Open Voice"
+            ></textarea>
+            <div class="composer-tools">
+              <button
+                type="button"
+                class="model-select"
+                id="model-select"
+                aria-haspopup="dialog"
+              >
+                <span id="model-label">Preview</span
+                ><span data-icon="chevron-down"></span>
+              </button>
+              <div class="grow"></div>
+              <button
+                type="button"
+                class="icon-button"
+                id="attach-audio"
+                title="Import an audio recording"
+                aria-label="Import an audio recording"
+              >
+                <span data-icon="paperclip"></span></button
+              ><button
+                type="button"
+                class="icon-button"
+                id="record-button"
+                title="Start recording"
+                aria-label="Start recording"
+              >
+                <span data-icon="mic"></span></button
+              ><button
+                type="submit"
+                class="send-button"
+                id="send-button"
+                title="Send message"
+                aria-label="Send message"
+              >
+                <span data-icon="arrow-up"></span>
+              </button>
+            </div>
+          </form>
+          <div class="composer-footnote" id="composer-footnote">
+            Your words stay yours.
+          </div>
+        </div>
+      </aside>
+    </div>
+    <canvas id="voice-overlay" aria-hidden="true"></canvas>
+    <div class="recording-controls" id="recording-controls" hidden>
+      <span class="recording-dot"></span><span id="recording-timer">0:00</span
+      ><button type="button" id="finish-recording" aria-label="Save recording">
+        <span data-icon="stop"></span></button
+      ><button
+        type="button"
+        id="cancel-recording"
+        aria-label="Cancel recording"
+      >
+        <span data-icon="x"></span>
+      </button>
+    </div>
+    <input type="file" id="audio-import" accept="audio/*" multiple hidden />
+    <input
+      type="file"
+      id="profile-photo"
+      accept="image/png,image/jpeg,image/webp"
+      hidden
+    />
+    <dialog id="dialog">
+      <form method="dialog" class="dialog-shell" id="dialog-form">
+        <div id="dialog-content"></div>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="scripts/desktop.js"></script>
+    <script src="scripts/appearance.js"></script>
+    <script src="scripts/settings-view.js"></script>
+    <script src="scripts/model-settings.js"></script>
+    <script src="scripts/waveform.js"></script>
+    <script src="scripts/template-commands.js"></script>
+    <script src="scripts/select-controls.js"></script>
+    <script src="scripts/activity.js"></script>
+    <script src="scripts/icons.js"></script>
+    <script src="scripts/audio-player.js"></script>
+    <script src="scripts/views/recording.js"></script>
+    <script src="scripts/views/templates.js"></script>
+    <script src="scripts/views/models.js"></script>
+    <script src="scripts/views/messages.js"></script>
+    <script src="scripts/views/profile.js"></script>
+    <script src="scripts/views/home.js"></script>
+    <script src="scripts/workspace.js"></script>
+  </body>
+</html>

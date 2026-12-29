@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "desktop",
+  "description": "Local desktop window events only; files, network and credentials are owned by Rust commands.",
+  "windows": ["main", "overlay"],
+  "permissions": ["core:default"]
+}
